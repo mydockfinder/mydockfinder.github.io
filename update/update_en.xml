@@ -4,14 +4,17 @@
     <log>If there is an update when the file file is missing, go to Steam Client - Library List - mydockfinder - right-click menu - Properties - Local File - Verify software file integrity
 If the desktop icon is not displayed after enabling pre-stage scheduling, you can right-click on the desktop-view-display desktop icon to enable display desktop icon	   
 	   Changelog
-·Optimized liquid glass rendering, reducing performance usage by 30%. Improved liquid glass rendering style, adjusted the glass display color to overlay color, changed the glass border glow to brightened overlay color—currently 99% similar to Mac. 
-·Brand-new window preview gradient blur effect, fixed crashes caused by gradient blur in window previews in previous versions.
-·Optimized audio device detection, fixed lag when clicking the MyFinder volume menu.
-·Fixed MyFinder tray icon sometimes not showing or displaying in the wrong order.
-·Fixed volume notification not changing when MyFinder was not enabled in previous versions.
-·Fixed MyFinder blocking parts of some windows in previous versions.
-·Fixed rendering color issues when selecting linear gradient blur and enabling HDR in MyFinder.
-·Fixed crashes caused by liquid glass in the last version.
-·Fixed crashes caused by certain detection paths in all previous versions.
-·Optimized global pointer management to reduce memory usage.
+·Fixed the issue where myfinder tray icon order was messed up after waking from screen-off
+·Added the ability to drag UWP apps directly from the Start menu to the dock to add icons
+·Optimized multi-screen usage: when using multiple screens and custom scaling is enabled, dock window previews, tabs, and other windows will sync with the custom scaling
+·Fixed the issue in the previous version where myfinder failed to eject USB drives
+·Fixed multi-screen leftover issues with dock and finder when the second screen is disconnected in all previous versions, as well as custom scaling not working problems
+·Fixed the 2-pixel offset issue in Liquid Glass screenshots in all previous versions
+·Fixed the issue where the second screen dock wouldn't display Liquid Glass on multi-screen startup in all previous versions
+·Fixed the one-second lag when clicking myfinder volume in display preferences in all previous versions
+·Fixed the issue where myfinder couldn't reactivate after sleep in auto-hide mode in all previous versions
+·Fixed issues in the previous version where enabling Liquid Glass caused lines when dock icons were around 80, and color artifacts on rounded corners when icons were below 50
+·Fixed right-click lag on dock icons in the previous version
+·Optimized liquid glass rendering in the dock to reduce graininess from refraction distortion
+·Fixed display issues in immersive mode for the second screen dock in previous versions
 </xml>
